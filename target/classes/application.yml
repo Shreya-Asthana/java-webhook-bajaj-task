@@ -1,0 +1,19 @@
+app:
+  user:
+    name: "John Doe"          # TODO: change
+    regNo: "REG12347"         # TODO: change
+    email: "john@example.com" # TODO: change
+
+  endpoints:
+    generate: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+
+  # If the API returns a separate webhook for submission we will use it.
+  # Otherwise, fallbackUrl can be used (usually not needed per problem statement).
+  fallbackSubmissionUrl: "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA"
+
+spring:
+  main:
+    web-application-type: none   # no embedded web server needed
+logging:
+  level:
+    root: INFO
